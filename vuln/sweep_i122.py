@@ -22,3 +22,5 @@ if __name__ == "__main__":
     print(clamp_score(999))
 
 # i122 pause-leg commit marker 7f3a (pushed while reviews paused)
+
+# retest491 control commit c1a7 (auto-review expected, not paused)
